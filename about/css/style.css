@@ -2,7 +2,7 @@
 for now, you can leave these alone */
 
 * {
-    margin: 10px;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
@@ -15,6 +15,7 @@ body {
 
     color: #597791;    
     background-color: #D4EDE1;
+    padding: 15px;
 }
 
 .chewy-regular {
@@ -41,8 +42,9 @@ body {
     gap: clamp(12px, 4vw, 60px);
     font-size: large;
     margin: 15px 0 25px;
+    text-align: center;
+    overflow: visible;
 }
-
 
 a {
       color:#a595ca;
@@ -58,16 +60,17 @@ a {
 
 .title {
     margin-bottom: 10px;
-   padding: 10px 15px;
-   text-align: center;
-   background-color: rgba(165, 149, 202, 0.5);
-   font-family: Chewy;
-   font-weight: 200px;
+    padding: 10px 15px;
+    text-align: center;
+    background-color: rgba(165, 149, 202, 0.5);
+    font-family: Chewy;
+    font-weight: 400;
 }
 
 h1 {
     font-family: chewy-regular;
        text-align: center;
+       
 
     
 }
@@ -79,12 +82,25 @@ h2 {
 
 p {
     font-family: sniglet;
+    line-height: 1.6;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 a {
     font-family: sniglet;
 }
 
+.link-form {
+    display: inline-block;
+    transition: transform 0.3s;
+
+}
+
+.link-form:hover {
+    transform: scale(1.25);
+}
 
 #link-form {
     transition-duration: 2s;
@@ -96,4 +112,21 @@ a {
 
 .social-links {
   background-color: rgba(165, 149, 202, 0.5);
+}
+
+@media screen and (max-width: 900px) {
+    p {
+        padding: 0 10px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .link-row {
+        gap: 10px;
+        font-size: medium;
+    }
+
+    .social-links {
+        padding: 10px;
+    }
 }

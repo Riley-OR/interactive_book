@@ -2,7 +2,7 @@
 for now, you can leave these alone */
 
 * {
-    margin: 10px;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
     overflow-x: hidden;
@@ -33,12 +33,24 @@ body {
 
     color: #597791;
     background-color: #d4ede1;
+    padding: 15px;
 }
 
 a {
     color:#a595ca;
     font-family: sniglet;
 }
+
+
+p {
+    font-family: sniglet;
+    line-height: 1.6;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
 .navlink {
     font-family: sniglet;
     color:#a595ca;
@@ -56,13 +68,8 @@ a {
     gap: clamp(12px, 4vw, 60px);
     font-size: large;
     margin: 15px 0 25px;
-}
-.link-row {
     text-align: center;
-    font-size: large;
-    display: flex;
-    justify-content: center;
-    gap: 60px;
+    overflow: visible;
 }
 
 #link-form {
@@ -118,4 +125,25 @@ img {
 .inspo-text {
     flex: 1;
     min-width: 0;
+}
+
+
+@media screen and (max-width: 600px) {
+    .inspo-item {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .inspo-image {
+        width: 100%;
+    }
+
+    .inspo-text {
+        width: 100%;
+    }
+
+    .link-row {
+        gap: 10px;
+        font-size: medium;
+    }
 }

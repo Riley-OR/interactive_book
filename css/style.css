@@ -151,6 +151,14 @@ a {
   padding: 25px;
   width: 100%;
   max-width: 650px;
+  position: relative;
+}
+
+.corner-sprite {
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    width: 100px;
 }
 
 
@@ -177,6 +185,24 @@ search up what Pokemon the last gap number is <3 */
 
 /* RESPONSIVE LAYOUT */
 
+
+@media screen and (max-width: 900px) {
+
+    .link-container {
+        gap: 15px;
+    }
+
+    .image-text {
+        gap: 15px;
+    }
+
+    .text-box {
+        padding: 20px;
+    }
+
+}
+
+
 @media screen and (max-width: 600px) {
 
     .text-box {
@@ -198,20 +224,15 @@ search up what Pokemon the last gap number is <3 */
         font-size: medium;
     }
 
-}
-
-@media screen and (max-width: 900px) {
-
-    .link-container {
-        gap: 15px;
+    .image-column {
+        flex: 2 1 0;
+        min-width: 0;
     }
 
-    .image-text {
-        gap: 15px;
-    }
-
-    .text-box {
-        padding: 20px;
+    .text-column {
+        flex: 3 1 0;
+        min-width: 0;
     }
 
 }
+
